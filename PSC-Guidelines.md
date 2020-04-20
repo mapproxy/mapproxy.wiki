@@ -1,6 +1,6 @@
 #  MapProxy Project Steering Committee Guidelines (DRAFT)
 
-Last updated: 2020-04-15
+Last updated: 2020-04-20
 
 ## Summay
 
@@ -60,12 +60,20 @@ In brief the project team votes on proposals on the mapproxy-dev mailing list. P
 
 The PSC is made up of individuals consisting of technical contributors (e.g. developers) and prominent members of the MapProxy user community. There is no set number of members for the PSC although the initial desire is to set the membership between 5-10 members.
 
+### Adding Members
+
 Any member of the mapproxy or mapproxy-dev mailing list may nominate someone for committee membership at any time. Only existing PSC committee members may vote on new members. Nominees must receive a majority vote from existing members to be added to the PSC.
+
+### Stepping Down
 
 If for any reason a PSC member is not able to fully participate then they certainly are free to step down. If a member is not active (e.g. no voting, no IRC or email participation) for a period of 12 months then the committee reserves the right to seek nominations to fill that position. Should that person become active again (hey, it happens) then they would certainly be welcome, but would require a nomination.
 
 ## Membership Responsibilities
 
+### Guiding Development
+
 Members should take an active role guiding the development of new features they feel passionate about. Once a change request has been accepted and given a green light to proceed does not mean the members are free of their obligation. PSC members voting “+1” for a change request are expected to stay engaged and ensure the change is implemented and documented in a way that is most beneficial to users. Note that this applies not only to change requests that affect code, but also those that affect the web site, technical infrastructure, policies and standards.
+
+### Participation
 
 PSC members are expected to be active on the mapproxy-dev mailing lists, subject to Open Source mailing list etiquette. Non-developer members of the PSC are not expected to respond to coding level questions, however they are expected to provide their thoughts and opinions on user level requirements and compatibility issues when RFC discussions take place.
