@@ -1,6 +1,6 @@
-#  MapProxy Project Steering Committee Guidelines (DRAFT)
+#  MapProxy Project Steering Committee Guidelines
 
-Last updated: 2020-04-20
+Last updated: 2020-08-28
 
 ## Summay
 
@@ -21,6 +21,13 @@ In brief the project team votes on proposals on the mapproxy-dev mailing list. P
 
 ## Current List of PSC Members
 
+- [Denis Rykov](https://github.com/drnextgis)
+- [Johannes Weskamm](https://github.com/weskamm)
+- [Just van den Broecke](https://github.com/justb4)
+- [Matt Walker](https://github.com/walkermatt)
+- [Oliver Tonnhofer](https://github.com/olt)
+- [Ramūnas Dronga](https://github.com/ramunasd)
+- [Tom Kralidis](https://github.com/tomkralidis)
 
 ## Detailed Process
 
