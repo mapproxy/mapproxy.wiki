@@ -2,7 +2,7 @@
 
 Last updated: 2020-08-28
 
-## Summay
+## Summary
 
 This document describes how the MapProxy Project Steering Committee (PSC) determines membership, and makes decisions on all aspects of the MapProxy project - both technical and non-technical.
 
@@ -17,7 +17,6 @@ Examples of PSC responsibilities:
  - setting project priorities, especially with respect to project sponsorship
 
 In brief the project team votes on proposals on the mapproxy-dev mailing list. Proposals are available for review for at least five days, and a single veto is sufficient delay progress though ultimately a majority of members can pass a proposal.
-
 
 ## Current List of PSC Members
 
@@ -48,20 +47,17 @@ In brief the project team votes on proposals on the mapproxy-dev mailing list. P
  - Addition and removal of members from the committee, as well as selection of a Chair should be handled as a proposal to the committee.
  - The Chair adjudicates in cases of disputes about voting.
 
-
-
 ## When is a Vote Required?
 
  - Any change to committee membership (new members, removing inactive members)
  - Changes to project infrastructure (e.g. tool, location or substantive configuration)
- - Anything that could cause backward compatibility issues.
- - Adding substantial amounts of new code.
- - Changing inter-subsystem APIs, or objects.
- - Issues of procedure.
- - When releases should take place.
+ - Anything that could cause backward compatibility issues
+ - Adding substantial amounts of new code
+ - Changing inter-subsystem APIs, or objects
+ - Issues of procedure
+ - When releases should take place
  - Anything dealing with relationships with external entities such as OSGeo
- - Anything that might be controversial.
-
+ - Anything that might be controversial
 
 ## Committee Membership
 
