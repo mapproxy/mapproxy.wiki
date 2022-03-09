@@ -16,7 +16,7 @@ Examples of PSC responsibilities:
  - formalization of affiliation with external entities such as OSGeo
  - setting project priorities, especially with respect to project sponsorship
 
-In brief the project team votes on proposals on the mapproxy-dev mailing list. Proposals are available for review for at least five days, and a single veto is sufficient delay progress though ultimately a majority of members can pass a proposal.
+In brief the project team votes on proposals on the [mapproxy-dev](https://lists.osgeo.org/mailman/listinfo/mapproxy-dev) mailing list. Proposals are available for review for at least five days, and a single veto is sufficient delay progress though ultimately a majority of members can pass a proposal.
 
 ## Current List of PSC Members
 
