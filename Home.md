@@ -1,1 +1,1 @@
-Welcome to the mapproxy wiki!
+Welcome to the MapProxy wiki!
